@@ -29,7 +29,7 @@ The primary audience for LearnDash Lms includes independent instructors, univers
 
 ## What It Looks Like
 
-![My Image](https://via.placeholder.com/150)
+![My Image](https://buddyboss.com/wp-content/uploads/2022/05/LearnDash-Profile-Achievements-1.png)
 
 ---
 
